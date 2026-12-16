@@ -2,6 +2,12 @@
 name = "endfio"
 version = "0.1.0"
 edition = "2021"
+authors = ["Mikolaj-A-Kowalski"]
+description = "Rust I/O library for ENDF-6 nuclear data files"
+repository = "https://github.com/Mikolaj-A-Kowalski/endfio"
+license = "MIT"
+keywords = ["nuclear", "nuclear data"]
+categories = ["science"]
 
 [dependencies]
 regex = "1"
