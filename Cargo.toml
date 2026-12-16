@@ -6,7 +6,7 @@ authors = ["Mikolaj-A-Kowalski"]
 description = "Rust I/O library for ENDF-6 nuclear data files"
 repository = "https://github.com/Mikolaj-A-Kowalski/endfio"
 license = "MIT"
-keywords = ["nuclear", "nuclear data"]
+keywords = ["nuclear", "nuclear-data", "ENDF-6"]
 categories = ["science"]
 
 [dependencies]
